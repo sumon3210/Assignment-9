@@ -1,0 +1,164 @@
+[
+  {
+    "id": "seed-room-1",
+    "name": "The Edison Innovation Pod",
+    "description": "Equipped with state-of-the-art interactive smartboard, Ultra-HD projector, and high speed wireless gigabit internet. Perfect for group projects and collaborative sessions.",
+    "imageURL": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&q=80&w=800",
+    "floor": 2,
+    "capacity": 6,
+    "hourlyRate": 15,
+    "amenities": [
+      "Whiteboard",
+      "Projector",
+      "Wi-Fi",
+      "Power Outlets",
+      "Air Conditioning"
+    ],
+    "ownerId": "system-owner",
+    "ownerEmail": "Infosumon77@gmail.com",
+    "ownerName": "Central Library Admin",
+    "createdAt": "2026-05-18T13:47:25.786Z"
+  },
+  {
+    "id": "seed-room-2",
+    "name": "Newton Quiet Sanctuary",
+    "description": "An absolute zero-noise, distraction-free environment tailored for deep work, master thesis defense preparations, or quiet research papers writing.",
+    "imageURL": "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=800",
+    "floor": 3,
+    "capacity": 2,
+    "hourlyRate": 10,
+    "amenities": [
+      "Quiet Zone",
+      "Wi-Fi",
+      "Power Outlets",
+      "Air Conditioning"
+    ],
+    "ownerId": "system-owner",
+    "ownerEmail": "Infosumon77@gmail.com",
+    "ownerName": "Central Library Admin",
+    "createdAt": "2026-05-19T13:47:25.786Z"
+  },
+  {
+    "id": "seed-room-3",
+    "name": "Ada Lovelace Coding Deck",
+    "description": "Optimized for development groups and peer programming. Featuring mechanical keyboards connectivity ports, whiteboards on multiple glass walls, and AC.",
+    "imageURL": "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&q=80&w=800",
+    "floor": 4,
+    "capacity": 4,
+    "hourlyRate": 12,
+    "amenities": [
+      "Whiteboard",
+      "Wi-Fi",
+      "Power Outlets",
+      "Air Conditioning"
+    ],
+    "ownerId": "system-owner",
+    "ownerEmail": "Infosumon77@gmail.com",
+    "ownerName": "Central Library Admin",
+    "createdAt": "2026-05-20T13:47:25.786Z"
+  },
+  {
+    "id": "seed-room-4",
+    "name": "Curie Biotech Brainstorming Nook",
+    "description": "Perfect for science and math research groups. Equipped with a large digital writing surface, wireless projection screen, and power hubs.",
+    "imageURL": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&q=80&w=800",
+    "floor": 1,
+    "capacity": 8,
+    "hourlyRate": 20,
+    "amenities": [
+      "Whiteboard",
+      "Projector",
+      "Wi-Fi",
+      "Power Outlets",
+      "Quiet Zone",
+      "Air Conditioning"
+    ],
+    "ownerId": "system-owner",
+    "ownerEmail": "Infosumon77@gmail.com",
+    "ownerName": "Central Library Admin",
+    "createdAt": "2026-05-21T13:47:25.786Z"
+  },
+  {
+    "id": "seed-room-5",
+    "name": "Shakespeare Creative Lounge",
+    "description": "An atmospheric comfortable lounge style room featuring bean bags, soft ambient lighting, writing boards, and zero-latency Wi-Fi to boost creative workflow.",
+    "imageURL": "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&q=80&w=800",
+    "floor": 2,
+    "capacity": 5,
+    "hourlyRate": 14,
+    "amenities": [
+      "Comfortable Seating",
+      "Wi-Fi",
+      "Power Outlets",
+      "Air Conditioning",
+      "Whiteboard"
+    ],
+    "ownerId": "system-owner",
+    "ownerEmail": "Infosumon77@gmail.com",
+    "ownerName": "Central Library Admin",
+    "createdAt": "2026-05-22T13:47:25.786Z"
+  },
+  {
+    "id": "seed-room-6",
+    "name": "Galileo Astronomy Lab",
+    "description": "High-floor glass cabin overlooking study courtyard. Ideal for individual focus study, online webinars, lectures, or academic interviews setup.",
+    "imageURL": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&q=80&w=800",
+    "floor": 5,
+    "capacity": 3,
+    "hourlyRate": 11,
+    "amenities": [
+      "Quiet Zone",
+      "Wi-Fi",
+      "Power Outlets",
+      "Air Conditioning"
+    ],
+    "ownerId": "system-owner",
+    "ownerEmail": "Infosumon77@gmail.com",
+    "ownerName": "Central Library Admin",
+    "createdAt": "2026-05-23T13:47:25.786Z"
+  },
+  {
+    "id": "room-oj53c76yh",
+    "name": "Students Study Room",
+    "description": "Students Study Room is a simple and comfortable learning space designed to help students focus on their studies, complete assignments, and improve productivity. The study room environment supports reading, writing, online learning, and group discussions in a calm atmosphere.",
+    "imageURL": "data:image/jpeg;base64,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",
+    "floor": 6,
+    "capacity": 6,
+    "hourlyRate": 53,
+    "amenities": [
+      "Comfortable Seating",
+      "Power Outlets",
+      "Wi-Fi",
+      "Whiteboard",
+      "Quiet Zone",
+      "Projector",
+      "Air Conditioning"
+    ],
+    "ownerId": "goog-7vwd4k41m",
+    "ownerEmail": "Infosumon77@gmail.com",
+    "ownerName": "Guest Researcher",
+    "createdAt": "2026-05-23T13:50:10.360Z"
+  },
+  {
+    "id": "room-ketmdtmh8",
+    "name": "Study Hub for Students",
+    "description": "Students Study Room is a simple and comfortable learning space designed to help students focus on their studies, complete assignments, and improve productivity. The study room environment supports reading, writing, online learning, and group discussions in a calm atmosphere.\n\nFeatures:\n\nQuiet and comfortable study environment\nSpace for reading and learning\nSuitable for school and college students\nClean and organized setup\nSupports focused study sessions\nIdeal for individual or group learning\n\nStudents can use this study room to improve concentration, manage study time, and create better learning habits every day.",
+    "imageURL": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSomnobxvBlT1-_F8it-iL1Rt3-kl9e7imw2A&s",
+    "floor": 7,
+    "capacity": 10,
+    "hourlyRate": 55,
+    "amenities": [
+      "Wi-Fi",
+      "Power Outlets",
+      "Comfortable Seating",
+      "Whiteboard",
+      "Quiet Zone",
+      "Projector",
+      "Air Conditioning"
+    ],
+    "ownerId": "goog-7vwd4k41m",
+    "ownerEmail": "Infosumon77@gmail.com",
+    "ownerName": "Guest Researcher",
+    "createdAt": "2026-05-23T14:15:52.990Z"
+  }
+]

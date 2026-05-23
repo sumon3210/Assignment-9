@@ -1,0 +1,18 @@
+[
+  {
+    "id": "book-wobj8zekm",
+    "roomId": "seed-room-3",
+    "roomName": "Ada Lovelace Coding Deck",
+    "roomImage": "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&q=80&w=800",
+    "userId": "goog-7vwd4k41m",
+    "userEmail": "Infosumon77@gmail.com",
+    "userName": "Guest Researcher",
+    "date": "2026-05-24",
+    "startTime": "09:00",
+    "endTime": "11:00",
+    "totalCost": 24,
+    "specialNote": "",
+    "status": "confirmed",
+    "createdAt": "2026-05-23T13:50:34.487Z"
+  }
+]

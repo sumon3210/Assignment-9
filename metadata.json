@@ -1,0 +1,6 @@
+{
+  "name": "StudyNook",
+  "description": "Library study room listing and booking application with double-booking prevention, occupant management, search & filters, and real-time JWT cookied authentication.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
